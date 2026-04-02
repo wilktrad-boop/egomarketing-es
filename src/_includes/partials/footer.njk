@@ -1,0 +1,56 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <a href="/" class="site-header__logo">Ego<span>Marketing</span></a>
+        <p>Agencia de marketing digital en Barcelona. Ayudamos a empresas a crecer con estrategias digitales orientadas a resultados.</p>
+        <div class="site-footer__social">
+          <a href="{{ site.social.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+          <a href="{{ site.social.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+          <a href="{{ site.social.twitter }}" target="_blank" rel="noopener" aria-label="Twitter">tw</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Servicios</h4>
+        <div class="site-footer__links">
+          {% for service in services %}
+            <a href="/servicios/{{ service.slug }}/">{{ service.title }}</a>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div>
+        <h4>Herramientas</h4>
+        <div class="site-footer__links">
+          {% for tool in tools %}
+            <a href="/herramientas/{{ tool.slug }}/">{{ tool.title }}</a>
+          {% endfor %}
+          <a href="/recursos/">Recursos recomendados</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Empresa</h4>
+        <div class="site-footer__links">
+          <a href="/nosotros/">Nosotros</a>
+          <a href="/blog/">Blog</a>
+          <a href="/contacto/">Contacto</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer__partners" style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: var(--space-lg); margin-top: var(--space-lg); margin-bottom: var(--space-lg);">
+      <h4 style="font-size: var(--font-size-xs); text-transform: uppercase; letter-spacing: 1px; color: var(--color-white); margin-bottom: var(--space-sm);">Sitios asociados</h4>
+      <div class="site-footer__links" style="display: flex; gap: var(--space-lg); flex-wrap: wrap;">
+        <a href="https://www.voz-a-texto.es/" target="_blank" rel="noopener">Voz a Texto</a>
+        <a href="https://www.tool-atlas.com/es/" target="_blank" rel="noopener">Tool Atlas</a>
+        <a href="https://www.herramientas-traductor.es/" target="_blank" rel="noopener">Herramientas Traductor</a>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>&copy; {{ "" | year }} {{ site.title }}. Todos los derechos reservados. · {{ site.address.street }}, {{ site.address.city }}</p>
+    </div>
+  </div>
+</footer>

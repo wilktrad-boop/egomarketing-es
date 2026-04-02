@@ -1,0 +1,16 @@
+{% if page.url != "/" %}
+<nav class="breadcrumbs" aria-label="Ruta de navegación">
+  <div class="container">
+    <a href="/">Inicio</a>
+    {% set urlParts = page.url | replace("/", " ") | trim | split(" ") %}
+    {% for part in urlParts %}
+      <span>›</span>
+      {% if loop.last %}
+        <span aria-current="page">{{ breadcrumbTitle | default(title) | default(part | replace("-", " ") | capitalize) }}</span>
+      {% else %}
+        <a href="/{{ urlParts | slice(0, loop.index) | join("/") }}/">{{ part | replace("-", " ") | capitalize }}</a>
+      {% endif %}
+    {% endfor %}
+  </div>
+</nav>
+{% endif %}

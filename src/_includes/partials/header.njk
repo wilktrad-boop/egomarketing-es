@@ -1,0 +1,34 @@
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="site-header__logo">Ego<span>Marketing</span></a>
+
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" aria-label="Navegación principal">
+      {% for item in navigation.main %}
+        {% if item.children %}
+          <div class="site-nav__item">
+            <a href="{{ item.url }}" class="site-nav__link{% if (page.url | startsWith(item.url)) %} site-nav__link--active{% endif %}">{{ item.label }} &#9662;</a>
+            <div class="site-nav__dropdown">
+              {% for child in item.children %}
+                <a href="{{ child.url }}">{{ child.label }}</a>
+              {% endfor %}
+            </div>
+          </div>
+        {% elif item.url == "/contacto/" %}
+          <div class="site-nav__item">
+            <a href="{{ item.url }}" class="site-nav__link site-nav__link--cta">{{ item.label }}</a>
+          </div>
+        {% else %}
+          <div class="site-nav__item">
+            <a href="{{ item.url }}" class="site-nav__link{% if page.url == item.url %} site-nav__link--active{% endif %}">{{ item.label }}</a>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </nav>
+  </div>
+</header>

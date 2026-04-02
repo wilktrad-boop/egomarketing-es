@@ -1,0 +1,16 @@
+---
+layout: layouts/base.njk
+---
+
+{% include "partials/breadcrumbs.njk" %}
+
+<section class="section">
+  <div class="container">
+    <h1>{{ title }}</h1>
+    <p class="section__header" style="text-align:left;margin-bottom:var(--space-xl);">{{ excerpt }}</p>
+
+    {{ content | safe }}
+  </div>
+</section>
+
+{% include "partials/cta-banner.njk" %}

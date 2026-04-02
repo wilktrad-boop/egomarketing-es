@@ -1,0 +1,72 @@
+---
+layout: layouts/tool.njk
+title: Analizador de Legibilidad
+metaTitle: "Analizador de Legibilidad de Textos en Español Gratis — EgoMarketing"
+metaDescription: "Analiza la legibilidad de tus textos en español con el índice Flesch-Szigriszt. Herramienta gratuita con recomendaciones de mejora."
+excerpt: "Analiza la legibilidad de tus textos en español usando el índice Flesch-Szigriszt y obtén recomendaciones concretas para mejorar tu contenido."
+pageType: tool
+toolScript: /assets/js/tools/analizador-legibilidad.js
+---
+
+<h2>¿Qué es la legibilidad y por qué importa?</h2>
+<p>La legibilidad mide la facilidad con la que un texto puede ser leído y comprendido. Un contenido legible retiene a los lectores, mejora la experiencia de usuario y contribuye al posicionamiento SEO.</p>
+<p>El índice Flesch-Szigriszt es la adaptación al español de la fórmula de legibilidad de Flesch. Tiene en cuenta la longitud de las frases y el número de sílabas por palabra para calcular un puntaje de 0 a 100.</p>
+
+<div class="tool-widget" id="readability-analyzer">
+  <h3>Analiza tu texto</h3>
+  <div class="form-group" style="margin-top: var(--space-lg);">
+    <label for="texto-analizar">Pega o escribe tu texto aquí</label>
+    <textarea id="texto-analizar" rows="8" placeholder="Pega aquí el texto que quieres analizar. La herramienta calculará automáticamente la legibilidad usando el índice Flesch-Szigriszt adaptado al español..."></textarea>
+  </div>
+  <button class="btn btn--primary" onclick="analizarLegibilidad()">Analizar legibilidad</button>
+
+  <div id="readability-results" class="tool-widget__result" style="display:none;">
+    <div class="calc-results">
+      <div class="calc-result-card">
+        <div class="calc-result-card__label">Índice Flesch-Szigriszt</div>
+        <div class="calc-result-card__value calc-result-card__value--accent" id="result-score">—</div>
+      </div>
+      <div class="calc-result-card">
+        <div class="calc-result-card__label">Nivel</div>
+        <div class="calc-result-card__value" id="result-level" style="font-size: var(--font-size-lg);">—</div>
+      </div>
+      <div class="calc-result-card">
+        <div class="calc-result-card__label">Palabras</div>
+        <div class="calc-result-card__value" id="result-words">—</div>
+      </div>
+      <div class="calc-result-card">
+        <div class="calc-result-card__label">Frases</div>
+        <div class="calc-result-card__value" id="result-sentences">—</div>
+      </div>
+    </div>
+    <div class="readability-meter" style="margin-top: var(--space-lg);">
+      <div class="readability-meter__fill" id="result-meter" style="width: 0%;"></div>
+    </div>
+    <p id="result-advice" style="margin-top: var(--space-md); font-size: var(--font-size-sm); color: var(--color-text-light);"></p>
+  </div>
+</div>
+
+<h2 style="margin-top: var(--space-3xl);">Escala de legibilidad Flesch-Szigriszt</h2>
+<div style="overflow-x: auto;">
+  <table style="width: 100%; border-collapse: collapse; margin-top: var(--space-lg);">
+    <thead>
+      <tr style="background: var(--color-gray-50);">
+        <th style="padding: var(--space-md); text-align: left; border-bottom: 2px solid var(--color-gray-200);">Puntuación</th>
+        <th style="padding: var(--space-md); text-align: left; border-bottom: 2px solid var(--color-gray-200);">Nivel</th>
+        <th style="padding: var(--space-md); text-align: left; border-bottom: 2px solid var(--color-gray-200);">Tipo de texto</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td style="padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-gray-200);">80-100</td><td style="padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-gray-200);">Muy fácil</td><td style="padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-gray-200);">Educación primaria</td></tr>
+      <tr><td style="padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-gray-200);">60-80</td><td style="padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-gray-200);">Fácil</td><td style="padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-gray-200);">Divulgación, blog</td></tr>
+      <tr><td style="padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-gray-200);">40-60</td><td style="padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-gray-200);">Normal</td><td style="padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-gray-200);">Prensa, contenido web</td></tr>
+      <tr><td style="padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-gray-200);">20-40</td><td style="padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-gray-200);">Difícil</td><td style="padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-gray-200);">Académico, técnico</td></tr>
+      <tr><td style="padding: var(--space-sm) var(--space-md);">0-20</td><td style="padding: var(--space-sm) var(--space-md);">Muy difícil</td><td style="padding: var(--space-sm) var(--space-md);">Científico, legal</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div style="margin-top: var(--space-2xl); padding: var(--space-xl); background: var(--color-gray-50); border-radius: var(--radius-lg);">
+  <h3>¿Necesitas contenido profesional y legible?</h3>
+  <p>Nuestro servicio de <a href="/servicios/marketing-contenidos/" style="color: var(--color-accent); font-weight: var(--font-weight-semibold);">marketing de contenidos</a> crea textos optimizados tanto para SEO como para la experiencia del lector.</p>
+</div>

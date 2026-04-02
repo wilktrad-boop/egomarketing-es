@@ -1,0 +1,107 @@
+---
+layout: layouts/base.njk
+title: Agencia de Marketing Digital en Barcelona
+metaTitle: "EgoMarketing — Agencia de Marketing Digital en Barcelona"
+metaDescription: "Agencia de marketing digital en Barcelona especializada en SEO, SEM, redes sociales y diseño web. Estrategias que generan resultados medibles para tu negocio."
+pageType: home
+ogImage: /assets/img/og-default.webp
+---
+
+{# Hero #}
+<section class="hero" style="background-image: linear-gradient(to right, rgba(26,35,50,0.92) 50%, rgba(26,35,50,0.7)), url('/assets/img/hero-marketing.webp'); background-size: cover; background-position: center;">
+  <div class="container">
+    <div class="hero__content">
+      <h1>Hacemos crecer tu negocio con <span>marketing digital</span></h1>
+      <p>Somos una agencia de marketing digital en Barcelona. Diseñamos estrategias personalizadas de SEO, publicidad online y redes sociales que convierten visitantes en clientes.</p>
+      <a href="/contacto/" class="btn btn--primary btn--lg">Solicitar auditoría gratuita</a>
+      <a href="/servicios/" class="btn btn--outline btn--lg">Ver servicios</a>
+    </div>
+  </div>
+</section>
+
+{# Servicios #}
+<section class="section">
+  <div class="container">
+    <div class="section__header">
+      <h2>Nuestros servicios de marketing digital</h2>
+      <p>Soluciones integrales para impulsar tu presencia online y aumentar tus ventas.</p>
+    </div>
+
+    <div class="grid grid--3">
+      {% for service in services %}
+      <a href="/servicios/{{ service.slug }}/" class="card">
+        <div class="card__icon">
+          {% if service.icon == "search" %}&#128269;{% endif %}
+          {% if service.icon == "target" %}&#127919;{% endif %}
+          {% if service.icon == "share" %}&#128247;{% endif %}
+          {% if service.icon == "edit" %}&#9997;{% endif %}
+          {% if service.icon == "layout" %}&#128187;{% endif %}
+          {% if service.icon == "mail" %}&#9993;{% endif %}
+        </div>
+        <h3 class="card__title">{{ service.title }}</h3>
+        <p class="card__text">{{ service.excerpt }}</p>
+        <span class="card__link">Saber más &rarr;</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{# Diferenciadores #}
+<section class="section section--gray">
+  <div class="container">
+    <div class="section__header">
+      <h2>Por qué elegir EgoMarketing</h2>
+    </div>
+
+    <div class="grid grid--3">
+      <div style="text-align:center;">
+        <div style="font-size: var(--font-size-4xl); margin-bottom: var(--space-md);">&#128200;</div>
+        <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Orientados a resultados</h3>
+        <p style="color: var(--color-text-light); font-size: var(--font-size-sm);">Cada estrategia se mide con KPIs claros. No prometemos posiciones, entregamos datos y crecimiento real.</p>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size: var(--font-size-4xl); margin-bottom: var(--space-md);">&#128101;</div>
+        <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Transparencia total</h3>
+        <p style="color: var(--color-text-light); font-size: var(--font-size-sm);">Informes detallados y acceso directo a tu equipo de marketing. Sin letra pequeña ni contratos eternos.</p>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size: var(--font-size-4xl); margin-bottom: var(--space-md);">&#128202;</div>
+        <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Decisiones basadas en datos</h3>
+        <p style="color: var(--color-text-light); font-size: var(--font-size-sm);">Utilizamos analítica avanzada y herramientas profesionales para tomar las mejores decisiones estratégicas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# Herramientas gratuitas #}
+<section class="section">
+  <div class="container">
+    <div class="section__header">
+      <h2>Herramientas gratuitas de marketing</h2>
+      <p>Utiliza nuestras herramientas gratuitas para optimizar tus campañas y mejorar tu presencia digital.</p>
+    </div>
+
+    <div class="grid grid--2">
+      {% for tool in tools | slice(0, 4) %}
+      <a href="/herramientas/{{ tool.slug }}/" class="card">
+        <span class="tag tag--accent">Gratis</span>
+        <h3 class="card__title" style="margin-top: var(--space-md);">{{ tool.title }}</h3>
+        <p class="card__text">{{ tool.excerpt }}</p>
+        <span class="card__link">Usar herramienta &rarr;</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{# CTA final #}
+<section class="section">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>Solicita tu auditoría digital gratuita</h2>
+      <p>Analizamos tu presencia online y te proponemos un plan de acción personalizado sin compromiso.</p>
+      <a href="/contacto/" class="btn btn--primary btn--lg">Empezar ahora</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,28 @@
+---
+layout: layouts/page.njk
+permalink: /blog/
+title: Blog
+metaTitle: "Blog de Marketing Digital — EgoMarketing"
+metaDescription: "Artículos, guías y consejos de marketing digital: SEO, SEM, redes sociales, contenidos y más. Aprende con los expertos de EgoMarketing."
+pageType: page
+---
+
+<h1>Blog de marketing digital</h1>
+<p style="font-size: var(--font-size-lg); color: var(--color-text-light); margin-bottom: var(--space-2xl); max-width: 640px;">
+  Artículos, guías y consejos prácticos para mejorar tu estrategia de marketing digital.
+</p>
+
+{% if collections.posts.length > 0 %}
+<div class="grid grid--2">
+  {% for post in collections.posts %}
+  <a href="{{ post.url }}" class="card">
+    <span class="tag">{{ post.date | fechaLegible }}</span>
+    <h2 class="card__title" style="margin-top: var(--space-md);">{{ post.data.title }}</h2>
+    <p class="card__text">{{ post.data.excerpt }}</p>
+    <span class="card__link">Leer artículo &rarr;</span>
+  </a>
+  {% endfor %}
+</div>
+{% else %}
+<p style="color: var(--color-text-light);">Próximamente publicaremos nuevos artículos. ¡Vuelve pronto!</p>
+{% endif %}

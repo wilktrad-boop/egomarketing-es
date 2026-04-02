@@ -1,0 +1,111 @@
+/* Tool-specific interactive styles */
+.serp-preview {
+  background: var(--color-white);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  margin-top: var(--space-lg);
+  font-family: Arial, sans-serif;
+}
+
+.serp-preview__title {
+  color: #1a0dab;
+  font-size: 20px;
+  line-height: 1.3;
+  margin-bottom: 4px;
+  cursor: pointer;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.serp-preview__url {
+  color: #006621;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.serp-preview__description {
+  color: #545454;
+  font-size: 14px;
+  line-height: 1.58;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.char-counter {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+  margin-top: var(--space-xs);
+}
+
+.char-counter--warning {
+  color: var(--color-accent);
+}
+
+.char-counter--danger {
+  color: var(--color-error);
+}
+
+/* Readability meter */
+.readability-meter {
+  height: 12px;
+  background: var(--color-gray-200);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin: var(--space-md) 0;
+}
+
+.readability-meter__fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width var(--transition-slow), background-color var(--transition-slow);
+}
+
+.readability-meter__fill--easy {
+  background-color: var(--color-success);
+}
+
+.readability-meter__fill--medium {
+  background-color: var(--color-accent);
+}
+
+.readability-meter__fill--hard {
+  background-color: var(--color-error);
+}
+
+/* Calculator result grid */
+.calc-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+.calc-result-card {
+  text-align: center;
+  padding: var(--space-lg);
+  background: var(--color-gray-50);
+  border-radius: var(--radius-md);
+}
+
+.calc-result-card__label {
+  font-size: var(--font-size-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-text-light);
+  margin-bottom: var(--space-xs);
+}
+
+.calc-result-card__value {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+}
+
+.calc-result-card__value--accent {
+  color: var(--color-accent);
+}

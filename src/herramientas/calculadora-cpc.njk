@@ -1,0 +1,74 @@
+---
+layout: layouts/tool.njk
+title: Calculadora de CPC
+metaTitle: "Calculadora de CPC y Coste por Clic Gratis — EgoMarketing"
+metaDescription: "Estima clics, conversiones y coste por adquisición para tus campañas de Google Ads. Calculadora de CPC gratuita y fácil de usar."
+excerpt: "Planifica tus campañas de publicidad online estimando clics, conversiones y coste por adquisición a partir de tu presupuesto y CPC medio."
+pageType: tool
+toolScript: /assets/js/tools/calculadora-cpc.js
+---
+
+<h2>¿Qué es el CPC y cómo afecta a tus campañas?</h2>
+<p>El CPC (Coste por Clic) es la cantidad que pagas cada vez que un usuario hace clic en tu anuncio. Es una métrica clave en publicidad de pago (Google Ads, Facebook Ads) que determina directamente cuántos clics puedes obtener con tu presupuesto.</p>
+<p>Conocer tu CPC medio te permite planificar mejor tus campañas, estimar el número de conversiones esperadas y calcular si la inversión será rentable.</p>
+
+<div class="tool-widget" id="cpc-calculator">
+  <h3>Calcula tu rendimiento estimado</h3>
+  <div class="grid grid--2" style="margin-top: var(--space-lg);">
+    <div class="form-group">
+      <label for="presupuesto">Presupuesto mensual (&euro;)</label>
+      <input type="number" id="presupuesto" placeholder="1000" min="0" step="50">
+    </div>
+    <div class="form-group">
+      <label for="cpc-medio">CPC medio (&euro;)</label>
+      <input type="number" id="cpc-medio" placeholder="0.50" min="0" step="0.01">
+    </div>
+    <div class="form-group">
+      <label for="tasa-conversion">Tasa de conversión (%)</label>
+      <input type="number" id="tasa-conversion" placeholder="3" min="0" max="100" step="0.1">
+    </div>
+    <div class="form-group">
+      <label for="valor-conversion">Valor medio por conversión (&euro;)</label>
+      <input type="number" id="valor-conversion" placeholder="100" min="0" step="10">
+    </div>
+  </div>
+  <button class="btn btn--primary" onclick="calcularCPC()">Calcular</button>
+
+  <div id="cpc-results" class="tool-widget__result" style="display:none;">
+    <div class="calc-results">
+      <div class="calc-result-card">
+        <div class="calc-result-card__label">Clics estimados</div>
+        <div class="calc-result-card__value calc-result-card__value--accent" id="result-clicks">—</div>
+      </div>
+      <div class="calc-result-card">
+        <div class="calc-result-card__label">Conversiones</div>
+        <div class="calc-result-card__value" id="result-conversiones">—</div>
+      </div>
+      <div class="calc-result-card">
+        <div class="calc-result-card__label">CPA (Coste por adquisición)</div>
+        <div class="calc-result-card__value" id="result-cpa-val">—</div>
+      </div>
+      <div class="calc-result-card">
+        <div class="calc-result-card__label">ROAS estimado</div>
+        <div class="calc-result-card__value" id="result-roas">—</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<h2 style="margin-top: var(--space-3xl);">¿Cómo reducir tu CPC?</h2>
+<div class="grid grid--2" style="margin-top: var(--space-lg);">
+  <div>
+    <h3>Optimiza tu Quality Score</h3>
+    <p style="color: var(--color-text-light);">Google premia los anuncios relevantes con CPCs más bajos. Mejora la relevancia de tus anuncios, la experiencia de tu landing page y el CTR esperado.</p>
+  </div>
+  <div>
+    <h3>Segmenta mejor tu audiencia</h3>
+    <p style="color: var(--color-text-light);">Cuanto más precisa sea tu segmentación, menos competencia tendrás y menor será tu CPC. Utiliza palabras clave long-tail y exclusiones de términos.</p>
+  </div>
+</div>
+
+<div style="margin-top: var(--space-2xl); padding: var(--space-xl); background: var(--color-gray-50); border-radius: var(--radius-lg);">
+  <h3>¿Quieres optimizar tus campañas de Google Ads?</h3>
+  <p>Nuestro equipo de <a href="/servicios/sem-google-ads/" style="color: var(--color-accent); font-weight: var(--font-weight-semibold);">especialistas en Google Ads</a> gestiona tus campañas con enfoque en ROI para que cada euro invertido genere el máximo retorno.</p>
+</div>

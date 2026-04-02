@@ -1,0 +1,133 @@
+<!-- Organization (all pages) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "{{ site.title }}",
+  "url": "{{ site.url }}",
+  "logo": "{{ site.url }}/assets/img/logo.png",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "{{ site.phone }}",
+    "contactType": "customer service",
+    "areaServed": "ES",
+    "availableLanguage": "Spanish"
+  },
+  "sameAs": [
+    "{{ site.social.twitter }}",
+    "{{ site.social.linkedin }}",
+    "{{ site.social.instagram }}"
+  ]
+}
+</script>
+
+{% if pageType == "home" %}
+<!-- LocalBusiness (homepage) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "{{ site.title }}",
+  "url": "{{ site.url }}",
+  "telephone": "{{ site.phone }}",
+  "email": "{{ site.email }}",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "{{ site.address.street }}",
+    "addressLocality": "{{ site.address.city }}",
+    "addressRegion": "{{ site.address.region }}",
+    "postalCode": "{{ site.address.postalCode }}",
+    "addressCountry": "{{ site.address.country }}"
+  },
+  "priceRange": "$$",
+  "openingHours": "Mo-Fr 09:00-18:00"
+}
+</script>
+{% endif %}
+
+{% if pageType == "service" %}
+<!-- Service -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "{{ title }}",
+  "description": "{{ metaDescription | default(excerpt) }}",
+  "provider": {
+    "@type": "Organization",
+    "name": "{{ site.title }}",
+    "url": "{{ site.url }}"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Spain"
+  },
+  "serviceType": "{{ title }}"
+}
+</script>
+{% endif %}
+
+{% if pageType == "tool" %}
+<!-- WebApplication -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "{{ title }}",
+  "description": "{{ metaDescription | default(excerpt) }}",
+  "url": "{{ site.url }}{{ page.url }}",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  }
+}
+</script>
+{% endif %}
+
+{% if pageType == "post" %}
+<!-- BlogPosting -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "{{ title }}",
+  "datePublished": "{{ date | isoDate }}",
+  "author": {
+    "@type": "Organization",
+    "name": "{{ site.title }}"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "{{ site.title }}",
+    "url": "{{ site.url }}"
+  }
+}
+</script>
+{% endif %}
+
+{% if page.url != "/" %}
+<!-- BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "{{ site.url }}/"
+    }{% set urlParts = page.url | replace("/", " ") | trim | split(" ") %}{% for part in urlParts %},
+    {
+      "@type": "ListItem",
+      "position": {{ loop.index + 1 }},
+      "name": "{{ part | replace("-", " ") | capitalize }}",
+      "item": "{{ site.url }}/{{ urlParts | slice(0, loop.index) | join("/") }}/"
+    }{% endfor %}
+  ]
+}
+</script>
+{% endif %}

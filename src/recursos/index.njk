@@ -1,0 +1,65 @@
+---
+layout: layouts/page.njk
+title: Recursos y Herramientas Recomendadas
+metaTitle: "Mejores Herramientas de Marketing Digital 2025 — Recomendaciones | EgoMarketing"
+metaDescription: "Las mejores herramientas de marketing digital que recomendamos a nuestros clientes: redes sociales, SEO, email marketing, analítica y más."
+pageType: page
+---
+
+<h1>Herramientas de marketing digital recomendadas</h1>
+<p style="font-size: var(--font-size-lg); color: var(--color-text-light); margin-bottom: var(--space-lg); max-width: 640px;">
+  Estas son las herramientas profesionales que utilizamos y recomendamos a nuestros clientes para gestionar su marketing digital.
+</p>
+<p style="font-size: var(--font-size-sm); color: var(--color-text-light); margin-bottom: var(--space-2xl);">
+  <em>Nota: algunos enlaces son de afiliado, lo que significa que recibimos una comisión si decides contratar a través de ellos, sin coste adicional para ti.</em>
+</p>
+
+<div class="grid grid--1" style="gap: var(--space-xl);">
+  {% for rec in recommendations %}
+  <div class="card card--affiliate">
+    <span class="card__badge">{{ rec.category }}</span>
+    <div class="grid grid--2" style="align-items: start; gap: var(--space-2xl);">
+      <div>
+        <h2 style="margin-top: var(--space-sm);">{{ rec.title }}</h2>
+        <div class="stars" style="margin: var(--space-sm) 0;">
+          {% for i in range(0, 5) %}{% if i < rec.rating | round(0, "floor") %}&#9733;{% else %}&#9734;{% endif %}{% endfor %}
+          <span style="font-size: var(--font-size-sm); color: var(--color-text-light); letter-spacing: 0;">{{ rec.rating }}/5</span>
+        </div>
+        <p style="margin-bottom: var(--space-lg);">{{ rec.excerpt }}</p>
+        <div class="card__price">{{ rec.price }}</div>
+        <p style="font-size: var(--font-size-sm); color: var(--color-text-light);">{{ rec.pricePlan }}</p>
+        <div style="margin-top: var(--space-lg);">
+          <a href="{{ rec.affiliateUrl }}" class="btn btn--primary" target="_blank" rel="noopener sponsored">Probar {{ rec.title }}</a>
+          <a href="/recursos/{{ rec.slug }}/" class="btn btn--outline-dark btn--sm" style="margin-left: var(--space-sm);">Ver análisis completo</a>
+        </div>
+      </div>
+      <div>
+        <div class="pros-cons">
+          <div class="pros">
+            <h4 style="font-size: var(--font-size-sm); color: var(--color-success); margin-bottom: var(--space-sm);">Ventajas</h4>
+            <ul>
+              {% for pro in rec.pros %}
+              <li>{{ pro }}</li>
+              {% endfor %}
+            </ul>
+          </div>
+          <div class="cons">
+            <h4 style="font-size: var(--font-size-sm); color: var(--color-error); margin-bottom: var(--space-sm);">Inconvenientes</h4>
+            <ul>
+              {% for con in rec.cons %}
+              <li>{{ con }}</li>
+              {% endfor %}
+            </ul>
+          </div>
+        </div>
+        <p style="font-size: var(--font-size-sm); margin-top: var(--space-md);"><strong>Ideal para:</strong> {{ rec.bestFor }}</p>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<div style="margin-top: var(--space-3xl); text-align: center;">
+  <p style="color: var(--color-text-light);">¿Necesitas ayuda para elegir las herramientas adecuadas para tu negocio?</p>
+  <a href="/contacto/" class="btn btn--primary" style="margin-top: var(--space-md);">Contactar con nosotros</a>
+</div>

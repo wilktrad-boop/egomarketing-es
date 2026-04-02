@@ -1,0 +1,69 @@
+---
+layout: layouts/tool.njk
+title: Calculadora de ROI de Marketing
+metaTitle: "Calculadora de ROI de Marketing Digital Gratis — EgoMarketing"
+metaDescription: "Calcula el retorno de inversión (ROI) de tus campañas de marketing digital. Herramienta gratuita con resultados instantáneos."
+excerpt: "Calcula rápidamente el retorno de inversión de tus campañas de marketing digital. Introduce tu inversión, ingresos generados y obtén tu ROI al instante."
+pageType: tool
+toolScript: /assets/js/tools/calculadora-roi.js
+---
+
+<h2>¿Qué es el ROI en marketing digital?</h2>
+<p>El ROI (Return on Investment) es la métrica fundamental para evaluar la rentabilidad de cualquier campaña de marketing. Mide la relación entre lo que inviertes y lo que obtienes a cambio, expresado como porcentaje.</p>
+<p>Un ROI positivo indica que tu campaña genera beneficios, mientras que un ROI negativo significa que estás perdiendo dinero. En marketing digital, se considera un buen ROI cualquier valor por encima del 500%.</p>
+
+<div class="tool-widget" id="roi-calculator">
+  <h3>Calcula tu ROI</h3>
+  <div class="grid grid--2" style="margin-top: var(--space-lg);">
+    <div class="form-group">
+      <label for="inversion">Inversión total en marketing (&euro;)</label>
+      <input type="number" id="inversion" placeholder="5000" min="0" step="100">
+    </div>
+    <div class="form-group">
+      <label for="ingresos">Ingresos generados (&euro;)</label>
+      <input type="number" id="ingresos" placeholder="25000" min="0" step="100">
+    </div>
+    <div class="form-group">
+      <label for="conversiones">Número de conversiones</label>
+      <input type="number" id="conversiones" placeholder="50" min="0">
+    </div>
+    <div class="form-group">
+      <label for="periodo">Período (meses)</label>
+      <input type="number" id="periodo" value="1" min="1" max="60">
+    </div>
+  </div>
+  <button class="btn btn--primary" onclick="calcularROI()">Calcular ROI</button>
+
+  <div id="roi-results" class="tool-widget__result" style="display:none;">
+    <div class="calc-results">
+      <div class="calc-result-card">
+        <div class="calc-result-card__label">ROI</div>
+        <div class="calc-result-card__value calc-result-card__value--accent" id="result-roi">—</div>
+      </div>
+      <div class="calc-result-card">
+        <div class="calc-result-card__label">Beneficio neto</div>
+        <div class="calc-result-card__value" id="result-beneficio">—</div>
+      </div>
+      <div class="calc-result-card">
+        <div class="calc-result-card__label">Coste por conversión</div>
+        <div class="calc-result-card__value" id="result-cpa">—</div>
+      </div>
+      <div class="calc-result-card">
+        <div class="calc-result-card__label">Ingresos por conversión</div>
+        <div class="calc-result-card__value" id="result-revenue-conv">—</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<h2 style="margin-top: var(--space-3xl);">¿Cómo se calcula el ROI?</h2>
+<p>La fórmula del ROI de marketing es sencilla:</p>
+<p style="background: var(--color-gray-50); padding: var(--space-lg); border-radius: var(--radius-md); font-family: monospace; font-size: var(--font-size-lg); text-align: center;">
+  ROI = ((Ingresos - Inversión) / Inversión) &times; 100
+</p>
+<p>Por ejemplo, si inviertes 5.000&euro; en una campaña y generas 25.000&euro; en ingresos, tu ROI sería del 400%. Esto significa que por cada euro invertido, obtienes 4 euros de beneficio neto.</p>
+
+<div style="margin-top: var(--space-2xl); padding: var(--space-xl); background: var(--color-gray-50); border-radius: var(--radius-lg);">
+  <h3>¿Necesitas ayuda para mejorar tu ROI?</h3>
+  <p>Nuestro equipo de <a href="/servicios/sem-google-ads/" style="color: var(--color-accent); font-weight: var(--font-weight-semibold);">expertos en Google Ads</a> y <a href="/servicios/email-marketing/" style="color: var(--color-accent); font-weight: var(--font-weight-semibold);">email marketing</a> puede ayudarte a optimizar tus campañas para maximizar tu retorno de inversión.</p>
+</div>
