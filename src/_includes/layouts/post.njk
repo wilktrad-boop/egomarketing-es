@@ -19,4 +19,23 @@ layout: layouts/base.njk
   </div>
 </article>
 
+{% set relatedPosts = collections.posts | rejectUrl(page.url) | slice(0, 3) %}
+{% if relatedPosts.length > 0 %}
+<section class="section section--gray">
+  <div class="container">
+    <h2 style="margin-bottom: var(--space-xl);">Artículos relacionados</h2>
+    <div class="grid grid--3">
+      {% for post in relatedPosts %}
+      <a href="{{ post.url }}" class="card">
+        <span style="font-size: var(--font-size-xs); color: var(--color-text-light);">{{ post.date | fechaLegible }}</span>
+        <h3 class="card__title" style="margin-top: var(--space-sm); font-size: var(--font-size-lg);">{{ post.data.title }}</h3>
+        <p class="card__text">{{ post.data.excerpt }}</p>
+        <span class="card__link">Leer artículo &rarr;</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 {% include "partials/cta-banner.njk" %}

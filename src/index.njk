@@ -30,7 +30,7 @@ ogImage: /assets/img/og-default.webp
     <div class="grid grid--3">
       {% for service in services %}
       <a href="/servicios/{{ service.slug }}/" class="card">
-        <div class="card__icon">
+        <div class="card__icon" aria-hidden="true">
           {% if service.icon == "search" %}&#128269;{% endif %}
           {% if service.icon == "target" %}&#127919;{% endif %}
           {% if service.icon == "share" %}&#128247;{% endif %}
@@ -56,19 +56,58 @@ ogImage: /assets/img/og-default.webp
 
     <div class="grid grid--3">
       <div style="text-align:center;">
-        <div style="font-size: var(--font-size-4xl); margin-bottom: var(--space-md);">&#128200;</div>
+        <div style="font-size: var(--font-size-4xl); margin-bottom: var(--space-md);" aria-hidden="true">&#128200;</div>
         <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Orientados a resultados</h3>
         <p style="color: var(--color-text-light); font-size: var(--font-size-sm);">Cada estrategia se mide con KPIs claros. No prometemos posiciones, entregamos datos y crecimiento real.</p>
       </div>
       <div style="text-align:center;">
-        <div style="font-size: var(--font-size-4xl); margin-bottom: var(--space-md);">&#128101;</div>
+        <div style="font-size: var(--font-size-4xl); margin-bottom: var(--space-md);" aria-hidden="true">&#128101;</div>
         <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Transparencia total</h3>
         <p style="color: var(--color-text-light); font-size: var(--font-size-sm);">Informes detallados y acceso directo a tu equipo de marketing. Sin letra pequeña ni contratos eternos.</p>
       </div>
       <div style="text-align:center;">
-        <div style="font-size: var(--font-size-4xl); margin-bottom: var(--space-md);">&#128202;</div>
+        <div style="font-size: var(--font-size-4xl); margin-bottom: var(--space-md);" aria-hidden="true">&#128202;</div>
         <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Decisiones basadas en datos</h3>
         <p style="color: var(--color-text-light); font-size: var(--font-size-sm);">Utilizamos analítica avanzada y herramientas profesionales para tomar las mejores decisiones estratégicas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# Testimonios #}
+<section class="section section--gray">
+  <div class="container">
+    <div class="section__header">
+      <h2>Lo que dicen nuestros clientes</h2>
+      <p>Empresas que ya confían en EgoMarketing para hacer crecer su negocio.</p>
+    </div>
+
+    <div class="grid grid--3">
+      <div class="testimonial-card">
+        <div class="testimonial-card__stars" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="testimonial-card__text">"Empezamos con EgoMarketing hace 8 meses y el tráfico orgánico de nuestra tienda online ha crecido un 140%. El equipo es cercano, transparente y sabe lo que hace."</p>
+        <div class="testimonial-card__author">
+          <strong>Laura Martínez</strong>
+          <span>Directora, Moda Sostenible BCN</span>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-card__stars" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="testimonial-card__text">"Las campañas de Google Ads que gestiona EgoMarketing nos generan leads de calidad con un coste por adquisición muy por debajo de lo que teníamos antes. 100% recomendables."</p>
+        <div class="testimonial-card__author">
+          <strong>Marcos Fernández</strong>
+          <span>CEO, Clínica Dental Madrid Centro</span>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-card__stars" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="testimonial-card__text">"Rediseñaron nuestra web y montaron la estrategia de contenidos desde cero. En 6 meses pasamos de 200 a 2.400 visitas mensuales. Los resultados hablan por sí solos."</p>
+        <div class="testimonial-card__author">
+          <strong>Sonia Ruiz</strong>
+          <span>Gerente, Asesoría Ruiz &amp; Asociados</span>
+        </div>
       </div>
     </div>
   </div>

@@ -21,7 +21,7 @@ pageType: page
     <div class="grid grid--2" style="align-items: start; gap: var(--space-2xl);">
       <div>
         <h2 style="margin-top: var(--space-sm);">{{ rec.title }}</h2>
-        <div class="stars" style="margin: var(--space-sm) 0;">
+        <div class="stars" style="margin: var(--space-sm) 0;" aria-hidden="true">
           {% for i in range(0, 5) %}{% if i < rec.rating | round(0, "floor") %}&#9733;{% else %}&#9734;{% endif %}{% endfor %}
           <span style="font-size: var(--font-size-sm); color: var(--color-text-light); letter-spacing: 0;">{{ rec.rating }}/5</span>
         </div>
@@ -29,7 +29,7 @@ pageType: page
         <div class="card__price">{{ rec.price }}</div>
         <p style="font-size: var(--font-size-sm); color: var(--color-text-light);">{{ rec.pricePlan }}</p>
         <div style="margin-top: var(--space-lg);">
-          <a href="{{ rec.affiliateUrl }}" class="btn btn--primary" target="_blank" rel="noopener sponsored">Probar {{ rec.title }}</a>
+          <a href="{{ rec.affiliateUrl }}" class="btn btn--primary" target="_blank" rel="noopener noreferrer sponsored">Probar {{ rec.title }}</a>
           <a href="/recursos/{{ rec.slug }}/" class="btn btn--outline-dark btn--sm" style="margin-left: var(--space-sm);">Ver análisis completo</a>
         </div>
       </div>

@@ -357,3 +357,198 @@
   font-size: var(--font-size-lg);
   letter-spacing: 2px;
 }
+
+/* Testimonial cards */
+.testimonial-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-gray-200);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.testimonial-card__stars {
+  color: var(--color-accent);
+  font-size: var(--font-size-lg);
+  letter-spacing: 2px;
+}
+
+.testimonial-card__text {
+  color: var(--color-text-light);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-base);
+  font-style: italic;
+  flex: 1;
+}
+
+.testimonial-card__author {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-top: 1px solid var(--color-gray-200);
+  padding-top: var(--space-md);
+}
+
+.testimonial-card__author strong {
+  font-size: var(--font-size-sm);
+  color: var(--color-primary);
+}
+
+.testimonial-card__author span {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+}
+
+/* Pricing cards */
+.pricing-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2xl);
+  border: 2px solid var(--color-gray-200);
+  text-align: center;
+  transition: all var(--transition-base);
+  position: relative;
+}
+
+.pricing-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.pricing-card--featured {
+  border-color: var(--color-accent);
+}
+
+.pricing-card__badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--color-accent);
+  color: var(--color-primary);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  padding: 0.3rem 1rem;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.pricing-card__price {
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  line-height: 1;
+  margin: var(--space-lg) 0 var(--space-sm);
+}
+
+.pricing-card__price span {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-normal);
+  color: var(--color-text-light);
+}
+
+.pricing-card__features {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin: var(--space-xl) 0;
+}
+
+.pricing-card__features li {
+  padding: var(--space-xs) 0;
+  padding-left: var(--space-xl);
+  position: relative;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+}
+
+.pricing-card__features li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  color: var(--color-success);
+  font-weight: var(--font-weight-bold);
+}
+
+/* FAQ accordion */
+.faq-item {
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.faq-item:first-child {
+  border-top: 1px solid var(--color-gray-200);
+}
+
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: var(--space-lg) 0;
+  text-align: left;
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-md);
+  font-family: var(--font-family);
+}
+
+.faq-question::after {
+  content: "+";
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-normal);
+  color: var(--color-accent);
+  flex-shrink: 0;
+  transition: transform var(--transition-base);
+}
+
+.faq-item--open .faq-question::after {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  display: none;
+  padding-bottom: var(--space-lg);
+  color: var(--color-text-light);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-base);
+}
+
+.faq-item--open .faq-answer {
+  display: block;
+}
+
+/* Newsletter form */
+.newsletter-form {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.newsletter-form input[type="email"] {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: var(--radius-md);
+  background: rgba(255,255,255,0.1);
+  color: var(--color-white);
+  font-size: var(--font-size-sm);
+  font-family: var(--font-family);
+}
+
+.newsletter-form input[type="email"]::placeholder {
+  color: rgba(255,255,255,0.5);
+}
+
+.newsletter-form input[type="email"]:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  background: rgba(255,255,255,0.15);
+}

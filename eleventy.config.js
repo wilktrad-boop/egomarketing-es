@@ -44,6 +44,11 @@ export default function (eleventyConfig) {
     return new Date().getFullYear();
   });
 
+  eleventyConfig.addFilter("rejectUrl", (arr, url) => {
+    if (!Array.isArray(arr)) return [];
+    return arr.filter((p) => p.url !== url);
+  });
+
   eleventyConfig.addCollection("servicios", (api) =>
     api
       .getFilteredByGlob("src/servicios/*.njk")
