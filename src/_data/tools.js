@@ -1,20 +1,20 @@
 export default [
   {
-    title: "Calculadora de ROI de Marketing",
+    title: "Calculadora de ROI de marketing",
     slug: "calculadora-roi-marketing",
     excerpt: "Calcula el retorno de inversión de tus campañas de marketing digital de forma rápida y precisa.",
     scriptPath: "/assets/js/tools/calculadora-roi.js",
     relatedService: "email-marketing"
   },
   {
-    title: "Generador de Meta Descripciones",
+    title: "Generador de meta descripciones",
     slug: "generador-meta-descripciones",
     excerpt: "Crea y previsualiza meta títulos y descripciones optimizadas para los resultados de Google.",
     scriptPath: "/assets/js/tools/generador-meta.js",
     relatedService: "seo"
   },
   {
-    title: "Analizador de Legibilidad",
+    title: "Analizador de legibilidad",
     slug: "analizador-legibilidad",
     excerpt: "Analiza la legibilidad de tus textos en español con el índice Flesch-Szigriszt y mejora tu contenido.",
     scriptPath: "/assets/js/tools/analizador-legibilidad.js",

@@ -1,5 +1,5 @@
 ---
-title: "Cómo Hacer SEO Local en España: Guía Completa para Negocios"
+title: "Cómo hacer SEO local en España: guía completa para negocios"
 excerpt: "Aprende a posicionar tu negocio local en Google con estrategias de SEO local probadas: Google Business Profile, reseñas, citas y contenido geolocalizado."
 metaTitle: "SEO local en España: guía para negocios locales (2026)"
 metaDescription: "Guía completa de SEO local para negocios en España. Optimiza tu Google Business Profile, consigue reseñas y posiciona tu negocio en las búsquedas locales."

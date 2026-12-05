@@ -1,0 +1,94 @@
+/* Contenu éditorial (articles, guides, pages légales) */
+.post-content {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+
+.post-content > * + * {
+  margin-top: var(--space-md);
+}
+
+.post-content h2 {
+  font-size: var(--font-size-2xl);
+  margin-top: var(--space-2xl);
+}
+
+.post-content h3 {
+  font-size: var(--font-size-xl);
+  margin-top: var(--space-xl);
+}
+
+.post-content h2 + *,
+.post-content h3 + * {
+  margin-top: var(--space-sm);
+}
+
+.post-content a {
+  color: var(--color-primary-light);
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.post-content a:hover {
+  color: var(--color-primary);
+  text-decoration-color: var(--color-accent-hover);
+}
+
+.post-content ul,
+.post-content ol {
+  padding-left: var(--space-lg);
+}
+
+.post-content ul {
+  list-style: disc;
+}
+
+.post-content ol {
+  list-style: decimal;
+}
+
+.post-content li + li {
+  margin-top: var(--space-xs);
+}
+
+.post-content li::marker {
+  color: var(--color-accent-hover);
+}
+
+.post-content blockquote {
+  border-left: 3px solid var(--color-accent);
+  padding-left: var(--space-md);
+  color: var(--color-text-light);
+}
+
+.post-content table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  font-size: var(--font-size-sm);
+  line-height: 1.5;
+}
+
+.post-content th,
+.post-content td {
+  padding: var(--space-sm) var(--space-md);
+  border-bottom: 1px solid var(--color-gray-200);
+  text-align: left;
+  vertical-align: top;
+}
+
+.post-content th {
+  background: var(--color-gray-50);
+  color: var(--color-primary);
+  font-weight: var(--font-weight-semibold);
+  white-space: nowrap;
+}
+
+.post-content code {
+  font-size: 0.9em;
+  background: var(--color-gray-100);
+  padding: 0.1em 0.35em;
+  border-radius: var(--radius-sm);
+}
