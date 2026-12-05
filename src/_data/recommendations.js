@@ -6,7 +6,7 @@ export default [
     excerpt: "Plataforma todo-en-uno para gestionar, programar y analizar tus redes sociales, anuncios y métricas web desde un único panel.",
     affiliateUrl: "https://f.mtr.cool/TYKNIP",
     price: "Desde 0€/mes",
-    pricePlan: "Plan gratuito disponible · Planes premium desde 22€/mes",
+    pricePlan: "Plan gratuito (1 marca) · Starter desde 20 €/mes, o 16 €/mes en pago anual (IVA no incluido)",
     rating: 4.5,
     pros: [
       "Gestión de múltiples redes desde un solo panel",
@@ -29,8 +29,8 @@ export default [
     category: "SEO y Análisis de Competencia",
     excerpt: "La suite SEO más completa del mercado: investigación de palabras clave, auditoría web, análisis de backlinks y seguimiento de posiciones.",
     affiliateUrl: "https://www.semrush.com/",
-    price: "Desde 108€/mes",
-    pricePlan: "Prueba gratuita de 7 días · Plan Pro desde 108€/mes",
+    price: "Desde 134 €/mes",
+    pricePlan: "Prueba gratuita de 7 días · Plan SEO desde 134 €/mes, o 112,52 €/mes en pago anual",
     rating: 4.5,
     pros: [
       "Base de datos de palabras clave más grande del sector",
@@ -55,7 +55,7 @@ export default [
     excerpt: "Plataforma de email marketing y automatización con excelente relación calidad-precio. Ideal para pequeñas y medianas empresas que quieren empezar con email marketing.",
     affiliateUrl: "https://www.brevo.com/es/",
     price: "Desde 0€/mes",
-    pricePlan: "Plan gratuito hasta 300 emails/día · Starter desde 19€/mes",
+    pricePlan: "Plan gratuito: 300 emails/día y hasta 100 000 contactos · Starter desde 7 €/mes",
     rating: 4.0,
     pros: [
       "Plan gratuito muy generoso",
@@ -80,7 +80,7 @@ export default [
     excerpt: "La herramienta de diseño gráfico más popular del mundo. Crea contenido visual profesional para redes sociales, presentaciones y marketing sin conocimientos de diseño.",
     affiliateUrl: "https://www.canva.com/es_es/",
     price: "Desde 0€/mes",
-    pricePlan: "Plan gratuito disponible · Canva Pro desde 13€/mes",
+    pricePlan: "Plan gratuito disponible · Canva Pro desde 12 €/mes o 110 €/año",
     rating: 4.5,
     pros: [
       "Facilísimo de usar, sin curva de aprendizaje",

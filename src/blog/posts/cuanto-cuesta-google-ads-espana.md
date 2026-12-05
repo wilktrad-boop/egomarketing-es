@@ -2,8 +2,9 @@
 title: "¿Cuánto Cuesta Google Ads en España? Precios y Factores que los Determinan"
 excerpt: "Descubre cuánto cuesta anunciarse en Google Ads en España: CPC medio por sector, presupuestos recomendados y cómo maximizar tu retorno de inversión."
 metaTitle: "¿Cuánto cuesta Google Ads en España? Precios 2026"
-metaDescription: "Descubre el coste real de Google Ads en España en 2025: CPC medio por sector, presupuesto mínimo recomendado y cómo calcular tu ROI antes de invertir."
+metaDescription: "Cuánto cuesta Google Ads en España en 2026: qué datos de CPC por sector existen, presupuesto mínimo razonable y cómo calcular el ROI antes de invertir."
 date: 2025-06-10
+updated: 2026-12-05
 pageType: post
 readTime: "6 min de lectura"
 ---
@@ -18,24 +19,30 @@ El precio que pagas no lo determines solo tú: también influye la competencia d
 
 El coste se mide principalmente en **CPC (coste por clic)**: pagas cada vez que alguien hace clic en tu anuncio.
 
-## CPC medio por sector en España en 2025
+## CPC medio por sector: qué datos hay para España
 
-Estos son los rangos de CPC promedio para los sectores más habituales en el mercado español:
+No existe un estudio público y oficial de CPC por sector para España. Los informes más citados, como el de [WordStream y LocaliQ](https://www.wordstream.com/blog/2026-google-ads-benchmarks), analizan campañas de Estados Unidos (más de 13 000 campañas entre abril de 2025 y marzo de 2026) y dan medianas en dólares. En España los clics suelen ser bastante más baratos.
 
-| Sector | CPC medio |
-|--------|-----------|
-| Abogados y servicios legales | 8€ – 25€ |
-| Seguros | 5€ – 18€ |
-| Clínicas dentales | 3€ – 10€ |
-| Inmobiliarias | 2€ – 8€ |
-| Software y SaaS B2B | 4€ – 15€ |
-| E-commerce (moda, electrónica) | 0,30€ – 2€ |
-| Hostelería y restauración | 0,50€ – 2,50€ |
-| Fontaneros y servicios urgentes | 3€ – 12€ |
-| Academias y formación | 2€ – 7€ |
-| Marketing y agencias | 3€ – 10€ |
+Por eso la tabla combina dos referencias: la mediana estadounidense por sector y, cuando existe, una estimación para una búsqueda concreta en España publicada en agosto de 2026 por [Adberg](https://adberg.agency/blog/cuanto-cuesta-google-ads) a partir de datos de Ahrefs.
 
-Como ves, la horquilla es muy amplia. Los sectores con mayor competencia y mayor valor del cliente (legal, seguros, salud) tienen los CPCs más elevados.
+| Sector | Ejemplo en España (búsqueda concreta) | Mediana EE. UU. 2026 |
+|--------|---------------------------------------|----------------------|
+| Servicios legales | «abogado laboralista»: 1,30 € | 9,87 $ |
+| Seguros y finanzas | «seguro de coche»: 3,90 € | 3,39 $ |
+| Clínicas dentales | «implante dental»: 0,45 € | 8,00 $ |
+| Reformas y reparaciones | «fontanero urgente»: 2,10 € | 8,33 $ |
+| Academias y formación | «academia de inglés»: 1,30 € | 4,81 $ |
+| Inmobiliarias | sin dato fiable | 3,22 $ |
+| Restaurantes y hostelería | sin dato fiable | 2,05 $ |
+| Servicios a empresas y SaaS | sin dato fiable | 5,87 $ |
+| Moda (ecommerce) | sin dato fiable | 4,44 $ |
+
+Dos lecturas útiles:
+
+- **Un CPC de una palabra clave no es tu CPC.** Dentro de un mismo sector, una búsqueda genérica («abogado») y una urgente o de alto valor («abogado divorcio express Madrid») pueden multiplicar el precio. La ciudad también cuenta: Madrid y Barcelona suelen ser más caras que una capital de provincia.
+- **Calcula tu propia estimación.** El [Planificador de palabras clave de Google Ads](https://ads.google.com/home/tools/keyword-planner/) te da rangos de puja por palabra clave, ubicación e idioma. Configúralo para España y para tu zona antes de fijar un presupuesto.
+
+Los sectores donde un cliente vale mucho (legal, seguros, salud) tienden a tener los clics más caros, porque más anunciantes compiten por ellos.
 
 ## ¿Qué presupuesto mínimo necesito?
 

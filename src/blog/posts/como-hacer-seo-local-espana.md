@@ -4,6 +4,7 @@ excerpt: "Aprende a posicionar tu negocio local en Google con estrategias de SEO
 metaTitle: "SEO local en España: guía para negocios locales (2026)"
 metaDescription: "Guía completa de SEO local para negocios en España. Optimiza tu Google Business Profile, consigue reseñas y posiciona tu negocio en las búsquedas locales."
 date: 2025-05-15
+updated: 2026-12-05
 pageType: post
 readTime: "7 min de lectura"
 ---
@@ -16,7 +17,7 @@ En este artículo te explicamos paso a paso cómo optimizar tu presencia online 
 
 El SEO local es la disciplina que optimiza tu presencia online para que aparezcas en los resultados de búsqueda cuando alguien en tu área geográfica busca los servicios o productos que ofreces.
 
-Cuando alguien escribe "dentista Barcelona" o "fontanero urgente Madrid" en Google, los primeros resultados son el **Local Pack**: el mapa con tres negocios destacados. Aparecer ahí puede significar un incremento del 30-50% en llamadas y visitas.
+Cuando alguien escribe "dentista Barcelona" o "fontanero urgente Madrid" en Google, los primeros resultados son el **Local Pack**: el mapa con tres negocios destacados. Es la parte de la página que más llamadas y peticiones de ruta genera para un negocio local, y la que más se ve en el móvil.
 
 ## 1. Optimiza tu ficha de Google Business Profile
 
@@ -30,7 +31,7 @@ Google Business Profile (antiguo Google My Business) es el pilar del SEO local. 
 
 **Selecciona la categoría correcta:** la categoría principal es uno de los factores de posicionamiento más importantes. Elige la más específica que describa tu negocio principal.
 
-**Sube fotos de calidad:** los negocios con fotos reciben un 35% más de clics. Sube fotos del local, del equipo, de tus productos o servicios, y actualízalas regularmente.
+**Sube fotos de calidad:** una ficha con fotos reales transmite confianza y da a Google más información sobre tu negocio. Sube fotos del local, del equipo, de tus productos o servicios, y actualízalas regularmente.
 
 **Publica actualizaciones frecuentes:** las publicaciones en Google Business Profile (ofertas, noticias, eventos) mantienen tu perfil activo y son valoradas positivamente por el algoritmo.
 
@@ -64,7 +65,7 @@ Incluye de forma natural términos como "en Barcelona", "en Madrid" o el barrio 
 
 ### Velocidad de carga en móvil
 
-El 70% de las búsquedas locales se realizan desde el móvil, a menudo desde la calle o el transporte. Una web lenta en móvil pierde clientes directamente. Utiliza [Google PageSpeed Insights](https://pagespeed.web.dev/) para medir y mejorar tu velocidad.
+Muchas búsquedas locales se hacen desde el móvil, a menudo desde la calle o el transporte. Una web lenta en móvil pierde clientes directamente. Utiliza [Google PageSpeed Insights](https://pagespeed.web.dev/) para medir y mejorar tu velocidad.
 
 ## 4. Consigue citas y menciones locales
 
