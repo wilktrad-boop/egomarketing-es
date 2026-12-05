@@ -1,0 +1,44 @@
+---
+layout: layouts/base.njk
+---
+
+{% include "partials/breadcrumbs.njk" %}
+
+<section class="hero" {% if guideImage %}style="background-image: linear-gradient(to right, rgba(26,35,50,0.92) 50%, rgba(26,35,50,0.6)), url('{{ guideImage }}'); background-size: cover; background-position: center;"{% endif %}>
+  <div class="container">
+    <div class="hero__content">
+      <span class="tag tag--accent">Guía</span>
+      <h1 style="margin-top: var(--space-md);">{{ title }}</h1>
+      <p>{{ excerpt }}</p>
+    </div>
+  </div>
+</section>
+
+<article class="section">
+  <div class="container" style="max-width: 760px;">
+    <p style="color: var(--color-text-light); font-size: var(--font-size-sm); margin-bottom: var(--space-xl);">
+      Actualizada el {{ (updated or page.date) | fechaLegible }} · {{ readTime | default("8 min de lectura") }}
+    </p>
+    <div class="post-content">
+      {{ content | safe }}
+    </div>
+  </div>
+</article>
+
+{% set otherGuides = collections.guias | rejectUrl(page.url) %}
+{% if otherGuides.length > 0 %}
+<section class="section section--gray">
+  <div class="container">
+    <h2 style="margin-bottom: var(--space-xl);">Otras guías</h2>
+    <div class="grid grid--3">
+      {% for g in otherGuides | slice(0, 3) %}
+      <a href="{{ g.url }}" class="card">
+        <h3 class="card__title" style="font-size: var(--font-size-lg);">{{ g.data.title }}</h3>
+        <p class="card__text">{{ g.data.excerpt }}</p>
+        <span class="card__link">Leer la guía &rarr;</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}

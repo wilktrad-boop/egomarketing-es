@@ -1,22 +1,23 @@
 ---
 layout: layouts/page.njk
 title: Contacto
-metaTitle: "Contacto — EgoMarketing, Agencia de Marketing Digital Barcelona"
-metaDescription: "Contacta con EgoMarketing para solicitar una auditoría digital gratuita. Estamos en Barcelona y trabajamos con empresas de toda España."
+metaTitle: "Contacto y colaboraciones | EgoMarketing"
+metaDescription: "Escribe a EgoMarketing para proponer una colaboración o un artículo patrocinado, señalar un error en un artículo o hacer una consulta sobre el blog."
 pageType: page
 ---
 
-<h1>Contacta con nosotros</h1>
+<h1>Contacto y colaboraciones</h1>
 
 <p style="font-size: var(--font-size-lg); color: var(--color-text-light); margin-bottom: var(--space-2xl); max-width: 640px;">
-  ¿Tienes un proyecto en mente? Solicita tu auditoría digital gratuita y te responderemos en menos de 24 horas.
+  ¿Quieres proponer un artículo patrocinado, has visto un dato desactualizado o tienes una sugerencia de tema? Escríbenos.
 </p>
 
 <div class="grid grid--2" style="align-items: start; gap: var(--space-3xl);">
   <div>
-    <form action="https://formspree.io/f/mvzdpjwv" method="POST">
+    <form action="{{ site.formAction }}" method="POST">
+      <input type="hidden" name="_subject" value="Contacto egomarketing.es">
       <div class="form-group">
-        <label for="nombre">Nombre completo</label>
+        <label for="nombre">Nombre</label>
         <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
       </div>
       <div class="form-group">
@@ -24,46 +25,32 @@ pageType: page
         <input type="email" id="email" name="email" required placeholder="tu@email.com">
       </div>
       <div class="form-group">
-        <label for="telefono">Teléfono</label>
-        <input type="tel" id="telefono" name="telefono" placeholder="+34 600 000 000">
-      </div>
-      <div class="form-group">
-        <label for="servicio">Servicio de interés</label>
-        <select id="servicio" name="servicio">
-          <option value="">Selecciona un servicio</option>
-          <option value="seo">Posicionamiento SEO</option>
-          <option value="sem">Publicidad Google Ads</option>
-          <option value="redes-sociales">Redes Sociales</option>
-          <option value="contenidos">Marketing de Contenidos</option>
-          <option value="diseno-web">Diseño Web</option>
-          <option value="email-marketing">Email Marketing</option>
+        <label for="motivo">Motivo</label>
+        <select id="motivo" name="motivo" required>
+          <option value="">Selecciona un motivo</option>
+          <option value="patrocinado">Artículo patrocinado o colaboración</option>
+          <option value="correccion">Corrección de un artículo</option>
+          <option value="sugerencia">Sugerencia de tema</option>
           <option value="otro">Otro</option>
         </select>
       </div>
       <div class="form-group">
         <label for="mensaje">Mensaje</label>
-        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+        <textarea id="mensaje" name="mensaje" rows="6" required placeholder="Cuéntanos en qué podemos ayudarte"></textarea>
+      </div>
+      <div class="form-group" style="display: flex; gap: var(--space-sm); align-items: flex-start;">
+        <input type="checkbox" id="privacidad" name="privacidad" value="acepto" required style="width: auto; margin-top: 4px;">
+        <label for="privacidad" style="font-weight: normal;">He leído la <a href="/privacidad/">política de privacidad</a> y acepto que se usen mis datos para responder a mi mensaje.</label>
       </div>
       <button type="submit" class="btn btn--primary btn--lg">Enviar mensaje</button>
     </form>
   </div>
 
   <div>
-    <div style="margin-bottom: var(--space-2xl);">
-      <h3>Dirección</h3>
-      <p style="color: var(--color-text-light);">{{ site.address.street }}<br>{{ site.address.postalCode }} {{ site.address.city }}<br>España</p>
-    </div>
-    <div style="margin-bottom: var(--space-2xl);">
-      <h3>Email</h3>
-      <p><a href="mailto:{{ site.email }}" style="color: var(--color-accent);">{{ site.email }}</a></p>
-    </div>
-    <div style="margin-bottom: var(--space-2xl);">
-      <h3>Teléfono</h3>
-      <p><a href="tel:{{ site.phone }}" style="color: var(--color-accent);">{{ site.phone }}</a></p>
-    </div>
-    <div>
-      <h3>Horario</h3>
-      <p style="color: var(--color-text-light);">Lunes a Viernes: 9:00 — 18:00<br>Sábados y Domingos: Cerrado</p>
-    </div>
+    <h2 style="font-size: var(--font-size-xl);">Artículos patrocinados</h2>
+    <p style="color: var(--color-text-light);">Publicamos contenidos patrocinados sobre marketing digital, software, ecommerce y temas afines para pymes. El artículo tiene que aportar algo útil al lector.</p>
+
+    <h2 style="font-size: var(--font-size-xl); margin-top: var(--space-2xl);">Correcciones</h2>
+    <p style="color: var(--color-text-light);">Indícanos la URL del artículo y el dato que hay que revisar, con una fuente si la tienes.</p>
   </div>
 </div>

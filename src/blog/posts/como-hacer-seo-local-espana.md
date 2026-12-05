@@ -1,7 +1,7 @@
 ---
 title: "Cómo Hacer SEO Local en España: Guía Completa para Negocios"
 excerpt: "Aprende a posicionar tu negocio local en Google con estrategias de SEO local probadas: Google Business Profile, reseñas, citas y contenido geolocalizado."
-metaTitle: "SEO Local en España 2025 — Guía para Negocios Locales | EgoMarketing"
+metaTitle: "SEO local en España: guía para negocios locales (2026)"
 metaDescription: "Guía completa de SEO local para negocios en España. Optimiza tu Google Business Profile, consigue reseñas y posiciona tu negocio en las búsquedas locales."
 date: 2025-05-15
 pageType: post
@@ -106,4 +106,4 @@ El SEO local es una inversión con un retorno excepcional para negocios con pres
 
 Empieza por optimizar tu ficha de Google Business Profile y conseguir reseñas: son las dos acciones con mayor impacto y puedes implementarlas esta misma semana.
 
-Si necesitas ayuda para desarrollar una estrategia de SEO local completa para tu negocio, nuestro [servicio de posicionamiento SEO](/servicios/seo/) incluye la optimización local como parte integral del trabajo.
+Para el resto del trabajo (SEO técnico, contenido y enlaces), sigue con la [guía de SEO para pymes](/guias/seo/).

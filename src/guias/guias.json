@@ -1,0 +1,5 @@
+{
+  "layout": "layouts/guide.njk",
+  "pageType": "guide",
+  "permalink": "/guias/{{ page.fileSlug }}/"
+}

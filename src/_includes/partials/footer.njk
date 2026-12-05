@@ -3,19 +3,14 @@
     <div class="site-footer__grid">
       <div class="site-footer__brand">
         <a href="/" class="site-header__logo">Ego<span>Marketing</span></a>
-        <p>Agencia de marketing digital en Barcelona. Ayudamos a empresas a crecer con estrategias digitales orientadas a resultados.</p>
-        <div class="site-footer__social">
-          <a href="{{ site.social.linkedin }}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
-          <a href="{{ site.social.instagram }}" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
-          <a href="{{ site.social.twitter }}" target="_blank" rel="noopener noreferrer" aria-label="Twitter">tw</a>
-        </div>
+        <p>Blog independiente de marketing digital para pymes en España. Guías prácticas, herramientas gratuitas y análisis de software, con fuentes.</p>
       </div>
 
       <div>
-        <h4>Servicios</h4>
+        <h4>Guías</h4>
         <div class="site-footer__links">
-          {% for service in services %}
-            <a href="/servicios/{{ service.slug }}/">{{ service.title }}</a>
+          {% for g in collections.guias %}
+            <a href="{{ g.url }}">{{ g.data.title | replace("Guía de ", "") | capitalize }}</a>
           {% endfor %}
         </div>
       </div>
@@ -26,33 +21,24 @@
           {% for tool in tools %}
             <a href="/herramientas/{{ tool.slug }}/">{{ tool.title }}</a>
           {% endfor %}
-          <a href="/recursos/">Recursos recomendados</a>
+          <a href="/recursos/">Software recomendado</a>
         </div>
       </div>
 
       <div>
-        <h4>Empresa</h4>
+        <h4>EgoMarketing</h4>
         <div class="site-footer__links">
-          <a href="/nosotros/">Nosotros</a>
+          <a href="/nosotros/">Quiénes somos</a>
           <a href="/blog/">Blog</a>
-          <a href="/tarifas/">Tarifas</a>
-          <a href="/contacto/">Contacto</a>
+          <a href="/contacto/">Contacto y colaboraciones</a>
+          <a href="/aviso-legal/">Aviso legal</a>
+          <a href="/privacidad/">Política de privacidad</a>
         </div>
-      </div>
-
-      <div style="grid-column: 1 / -1; border-top: 1px solid rgba(255,255,255,0.1); padding-top: var(--space-lg); margin-top: var(--space-sm);">
-        <h4 style="margin-bottom: var(--space-sm);">Consejos de marketing digital, gratis</h4>
-        <p style="font-size: var(--font-size-sm); color: var(--color-gray-400); margin-bottom: var(--space-md);">Recibe estrategias, recursos y casos prácticos directamente en tu bandeja de entrada. Sin spam.</p>
-        <form action="https://formspree.io/f/mvzdpjwv" method="POST" class="newsletter-form">
-          <input type="hidden" name="_subject" value="Newsletter subscription">
-          <input type="email" name="email" placeholder="tu@email.com" required aria-label="Tu correo electrónico">
-          <button type="submit" class="btn btn--primary btn--sm">Suscribirme</button>
-        </form>
       </div>
     </div>
 
     <div class="site-footer__bottom">
-      <p>&copy; {{ "" | year }} {{ site.title }}. Todos los derechos reservados. · {{ site.address.street }}, {{ site.address.city }}</p>
+      <p>&copy; {{ "" | year }} {{ site.title }}. Blog independiente de marketing digital.</p>
     </div>
   </div>
 </footer>

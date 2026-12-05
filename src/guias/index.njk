@@ -1,0 +1,23 @@
+---
+layout: layouts/page.njk
+permalink: /guias/
+title: Guías
+metaTitle: "Guías de marketing digital para pymes | EgoMarketing"
+metaDescription: "Guías prácticas de marketing digital para pequeñas empresas: SEO, Google Ads, redes sociales, contenidos, diseño web y email marketing, paso a paso."
+pageType: page
+---
+
+<h1>Guías de marketing digital</h1>
+<p style="font-size: var(--font-size-lg); color: var(--color-text-light); margin-bottom: var(--space-2xl); max-width: 640px;">
+  Seis guías de fondo para entender cada canal, ponerlo en marcha tú mismo y saber qué pedir si decides delegarlo.
+</p>
+
+<div class="grid grid--2">
+  {% for g in collections.guias %}
+  <a href="{{ g.url }}" class="card">
+    <h2 class="card__title">{{ g.data.title }}</h2>
+    <p class="card__text">{{ g.data.excerpt }}</p>
+    <span class="card__link">Leer la guía &rarr;</span>
+  </a>
+  {% endfor %}
+</div>

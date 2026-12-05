@@ -49,10 +49,10 @@ export default function (eleventyConfig) {
     return arr.filter((p) => p.url !== url);
   });
 
-  eleventyConfig.addCollection("servicios", (api) =>
+  eleventyConfig.addCollection("guias", (api) =>
     api
-      .getFilteredByGlob("src/servicios/*.njk")
-      .filter((p) => p.url !== "/servicios/")
+      .getFilteredByGlob("src/guias/*.md")
+      .sort((a, b) => (a.data.order || 99) - (b.data.order || 99))
   );
 
   eleventyConfig.addCollection("herramientas", (api) =>
@@ -62,7 +62,9 @@ export default function (eleventyConfig) {
   );
 
   eleventyConfig.addCollection("posts", (api) =>
-    api.getFilteredByGlob("src/blog/posts/*.md").reverse()
+    api
+      .getFilteredByGlob("src/blog/posts/*.md")
+      .sort((a, b) => b.date - a.date)
   );
 
   return {
