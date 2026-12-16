@@ -1,6 +1,8 @@
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/CNAME");
+  // Fichiers de vérification des plateformes de liens, servis à la racine
+  eleventyConfig.addPassthroughCopy({ "src/verif": "/" });
 
   eleventyConfig.addFilter("fechaLegible", (dateObj) => {
     return new Date(dateObj).toLocaleDateString("es-ES", {
